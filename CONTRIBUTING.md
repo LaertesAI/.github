@@ -1,7 +1,7 @@
 # Contributing to Laertes
 
-These rules hold for every public repository of Laertes that has no CONTRIBUTING file of its own. Today that is
-[Penelope](https://github.com/LaertesAI/Penelope). One developer maintains the code, so an answer can take days.
+These rules hold for public repositories of Laertes that have no CONTRIBUTING file of their own, including
+[Panto-Engine](https://github.com/LaertesAI/Panto-Engine) and [Penelope](https://github.com/LaertesAI/Penelope). One developer maintains the code, so an answer can take days.
 
 ## Before you write code
 
@@ -37,4 +37,6 @@ These rules hold for every public repository of Laertes that has no CONTRIBUTING
 
 ## Licence
 
-A contribution is published under the licence of its repository. Penelope uses the MIT licence.
+Each repository defines its own licence in its `LICENSE` file:
+- **[Panto-Engine](https://github.com/LaertesAI/Panto-Engine):** Open Source under **Apache 2.0** (free for personal, research, and commercial use). Contributions are licensed under Apache 2.0.
+- **[Penelope](https://github.com/LaertesAI/Penelope) & [Penelope-Desktop](https://github.com/LaertesAI/Penelope-Desktop):** **Laertes Source-Available Non-Commercial Non-Derivative License 1.0** (free to download and run for personal/research use; no modifications, derivative works, or commercial use without written permission). Bug reports and issues are welcome; code changes require explicit written agreement.
