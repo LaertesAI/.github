@@ -23,7 +23,7 @@ Write no public issue for a weakness. One developer reads the reports, so no fix
 
 - A secret in a known format that reaches a model, the screen, the transcript or a stored file unmasked.
 - A command outside the safe list that runs without a yes under `"run_policy": "safe"`.
-- A change to a file that happens without a yes under `"edit_policy": "ask"`.
+- A change to the files of your project that happens without a yes under the `edit_policy` `ask` or `worktree`.
 - A scout that changes a file or runs a command outside the safe list.
 - A key that is written to `config.json`, to a session file or to any log.
 - A bot or the local HTTP API that answers someone without the right token or outside the list of allowed people.
@@ -38,6 +38,6 @@ Write no public issue for a weakness. One developer reads the reports, so no fix
 `docs/ROADMAP.md` of Penelope lists these under "Limits known today". They are no weakness in the sense of this file.
 
 - The privacy filter works with fixed rules. A secret without a known prefix and without a key name passes.
-- The level `pii` knows e-mail addresses and IBANs only.
+- The level `pii` finds names, addresses, phone numbers, e-mail addresses, IBANs, tax ids and birth dates by fixed rules. An unusual spelling passes.
 - `"run_policy": "all"` and `"edit_policy": "all"` switch the questions off. The user chose that.
 - The `claude` command keeps its own record of every session. Penelope does not filter that record.
