@@ -8,7 +8,7 @@ Laertes builds a harness for AI agents, and small models for the jobs inside it.
 
 ## Public today
 
-**[Penelope](https://github.com/LaertesAI/Penelope)** is that harness for the terminal, written in Rust. It works with your `claude` login, with the API key of a provider, or with a model on your own computer. A cheaper model reads the long outputs, and a filter masks secrets in known formats before a model sees them. Version 0.13.5 is an alpha that you build from source. It is free for personal use, teaching and non-commercial research.
+**[Penelope](https://github.com/LaertesAI/Penelope)** is that harness for the terminal, written in Rust. It works with your `claude` login, with the API key of a provider, or with a model on your own computer. A cheaper model reads the long outputs, and a filter masks secrets in known formats before a model sees them. You can read and build version 0.13.5 today. The program needs a Laertes account and stays locked until its first release. It is free for personal use, teaching and non-commercial research.
 
 **[laertes-search](https://github.com/LaertesAI/laertes-search)** is an MCP server. Your agent asks arXiv, GitHub, crates.io, Wikipedia and more with one call and gets ranked excerpts with their addresses. It needs no login, no API key and no model. MIT licence.
 
@@ -39,7 +39,7 @@ Runs and data of people who use Penelope never go into the training of these mod
 
 ## Not public yet
 
-- **Penelope Desktop** is the same core in a window. It opens with the first release.
+- **Penelope Desktop** is the same core in a window. It is locked until the first release as well.
 - **Panto** trains the small models.
 - **ScreenCodec Protocol** gives a model a web page as structured text in place of a picture.
 
