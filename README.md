@@ -5,7 +5,8 @@ The profile and the default files of the organisation [LaertesAI](https://github
 | Path | What GitHub does with it |
 |---|---|
 | [`profile/README.md`](profile/README.md) | shows it on the page of the organisation |
-| [`profile/lockups/`](profile/lockups) | the ten lockups (picture, name and job) at 688 pixels on the paper colour, used by the profile |
+| [`profile/weave.png`](profile/weave.png) | the picture at the top, drawn by [`profile/weave.py`](profile/weave.py) |
+| [`profile/lockups/`](profile/lockups) | ten lockups (picture, name and job) with 688 pixels, eight of them stand in the profile |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | links it when someone opens an issue or a pull request |
 | [`SECURITY.md`](SECURITY.md) | shows it under Security of a repository |
 | [`SUPPORT.md`](SUPPORT.md) | links it on the page for a new issue |
@@ -16,4 +17,14 @@ The profile and the default files of the organisation [LaertesAI](https://github
 A default file counts for a public repository that has no file of the same kind. A repository with any file in its
 own `.github/ISSUE_TEMPLATE` folder uses none of the forms here.
 
-The version and the state in `profile/README.md` are written by hand. Change them with every release of Penelope.
+## With every release of Penelope
+
+1. Draw the picture again. It needs Python with Pillow and a full clone of Penelope:
+
+   ```sh
+   python3 profile/weave.py ../Penelope
+   ```
+
+   The script prints the count of files and commits and the two dates. They belong into the line under the picture.
+2. Change the version in `profile/README.md`.
+3. Compare the table of measurements with `docs/RESEARCH.md` of Penelope. A newer run replaces the older one.
