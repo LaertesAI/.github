@@ -1,75 +1,50 @@
-<p align="center"><img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/hero-laertes.jpg" alt="Laertes AI — Build Your AI Out of Parts" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/weave.png" alt="Penelope sits at her loom. The cloth that leaves it is the history of the repository Penelope: one thread per file, one bright knot per change." width="100%"></p>
 
-<p align="center">
-  <a href="https://github.com/LaertesAI/Panto-Engine"><img src="https://img.shields.io/badge/Panto_Engine-Apache_2.0-6FA58C?style=flat-square&labelColor=181818" alt="Panto Engine Apache 2.0"></a>
-  <a href="https://github.com/LaertesAI/Penelope"><img src="https://img.shields.io/badge/Penelope-v0.12.0_(Rust)-D2693F?style=flat-square&labelColor=181818" alt="Penelope v0.12.0 Rust"></a>
-  <a href="https://github.com/LaertesAI/Penelope-Desktop"><img src="https://img.shields.io/badge/Desktop-Tauri_2_(Werkbank)-262626?style=flat-square&labelColor=181818" alt="Penelope Desktop Tauri 2"></a>
-</p>
+<p align="center"><sub>Penelope weaves a cloth for Laertes. This one is her own history. A thread is one of the 214 Rust files, a bright knot is a commit that changed it: 532 commits from 23 November to 22 December 2026. <a href="https://github.com/LaertesAI/.github/blob/main/profile/weave.py">weave.py</a> draws it from the public repository.</sub></p>
 
-# Laertes AI
+# Laertes
 
-**Build your AI out of parts — not one monolithic black box.**
+Laertes builds a harness for AI agents, and small models for the jobs inside it. A harness is the program between you and a language model: it runs the tools, asks before something changes, keeps the memory and writes the bill.
 
-Laertes builds modular, local-first AI infrastructure: an open-source training engine (**Panto Engine**) for small specialist models, a native Rust agent harness (**Penelope**), and a zero-Electron desktop workbench (**Penelope Desktop**).
+## Public today
 
-Instead of sending every file read, JSON schema retry, and privacy redaction to a giant cloud model, we split agent work across deterministic Rust plumbing and small local specialists (0.5B–3B) trained in Day/Night sleep cycles.
+**[Penelope](https://github.com/LaertesAI/Penelope)** is that harness for the terminal, written in Rust. It works with your `claude` login, with the API key of a provider, or with a model on your own computer. A cheaper model reads the long outputs, and a filter masks secrets in known formats before a model sees them. Version 0.13.5 is an alpha that you build from source. It is free for personal use, teaching and non-commercial research.
 
-## Repositories
+**[laertes-search](https://github.com/LaertesAI/laertes-search)** is an MCP server. Your agent asks arXiv, GitHub, crates.io, Wikipedia and more with one call and gets ranked excerpts with their addresses. It needs no login, no API key and no model. MIT licence.
 
-| Repository | What it is | Status & License |
-|---|---|---|
-| [**Panto-Engine**](https://github.com/LaertesAI/Panto-Engine) | Day/Night sleep consolidation (`panto sleep`), LoRA distillation, vocab pruning, and transactional **Open Weight Programming** (`panto owp`) for small local models. | **Public**, `v0.1.0`, 178 tests — **Apache 2.0** *(commercial-friendly Open Source)* |
-| [**Penelope**](https://github.com/LaertesAI/Penelope) | Modular terminal agent harness in Rust: `<50 µs` deterministic tool-call repair (Typestate-Eurykleia), key-scoped MVCC for parallel workers (Mitos v2), 35 providers, 83 MCP tools, local privacy filter. | **Public**, `v0.12.0` alpha, 1,340+ tests — **Source-Available** *(free personal/research download, non-commercial, no derivatives)* |
-| [**Penelope-Desktop**](https://github.com/LaertesAI/Penelope-Desktop) | Native *Werkbank* graphical workbench built with Rust & Tauri 2 (zero Electron) on `penelope-core`, with sandboxed child-webview preview and cross-device Synapse sync. | `v0.1.0` alpha, 129 Rust + 386 JS tests — **Source-Available** *(non-commercial, no derivatives)* |
-| **ScreenCodec MCP** | An MCP server that hands a web browser to a model as structured text instead of screenshots. | Private *(in research)* |
+## Measured against Claude Code
 
-## Measured Numbers
+Both sides got the same tasks with hidden checks, three rounds each. Euros are computed list prices for one round.
 
-Every number below is tied to a reproducible run or automated test suite (state: December 2026):
-
-| System | Measurement | Result | Notes / Caveats |
+| Tasks | Claude Code | Penelope | Raw data |
 |---|---|---|---|
-| **Panto Engine + Nostos 0.6B** | Internal tool-calling (`main` / `fresh_penelope5`) | **94.2–96.5%** / **91.8%** (+56.4 pts vs base `Qwen3-0.6B`) | Runs in `<2 GB` VRAM. Official BFCL v4 over-abstention is actively being addressed via `panto sleep` + SimPO margin loss. |
-| **Panto Engine** | Offline unit test suite (`panto selftest`) | **178 passing** (~5 s on CPU) | Covers sleep consolidation, OWP rollback, curriculum, speculative verify, chronos. |
-| **Penelope Core** | Offline Rust test suite (`cargo test --workspace`) | **1,340+ passing** (0 network calls) | Includes Mitos-MVCC, Typestate-Eurykleia, Privacy Filter, Sisyphus, ConformalGate, Budget. |
-| **Penelope Desktop** | Offline Rust + JS test suite | **129 Rust + 386 JS passing** | Native Tauri 2 shell, zero Electron. |
-| **ScreenCodec MCP** | Tokens per web page (`lean`) & injection defense | **224 tokens/page** (vs 1,105–2,691 for screenshots), **0/96** injections succeeded | Synthetic benchmark; real-world web precision still being hardened. |
+| 10 hard tasks, Sonnet on both sides | 28 of 30 solved, 0.770 € | 30 of 30 solved, 0.298 € | [17 Dec 2026](https://github.com/LaertesAI/Penelope/blob/main/docs/bench/2026-12-17-claude-vs-penelope.jsonl) |
+| 15 tasks from SWE-bench Lite, Sonnet on both sides | 41 of 45 solved, 1.878 € | 41 of 45 solved, 1.270 € | [17 Dec 2026](https://github.com/LaertesAI/Penelope/blob/main/docs/bench/2026-12-17-swebench-lite-claude-vs-penelope.jsonl) |
+| 8 small programs from nothing. In Penelope Haiku works and Sonnet checks | 23 of 24 solved, 1.631 € | 23 of 24 solved, 0.425 € | [18 Dec 2026](https://github.com/LaertesAI/Penelope/blob/main/docs/bench/2026-12-18-newbuild-twp9.jsonl) |
 
-## Specialist Model Families
+The sets are small, so one or two solved tasks more prove nothing. Penelope needed 18 % more time on the 10 hard tasks. The setup of the last row changed after a review and has not been measured again. [RESEARCH.md](https://github.com/LaertesAI/Penelope/blob/main/docs/RESEARCH.md) lists every run, including the ones that failed.
 
-Every family has one narrow job. Penelope already has a slot for each role (backed by rules or a configurable model until the dedicated specialist ships):
+## Eight jobs, eight small models
 
-| Family | Role | Current State |
-|---|---|---|
-| **Nostos** | Tool calling & local scout | **Active** — `Nostos 0.6B` (`Qwen3-0.6B` base) in Day/Night sleep training via Panto Engine |
-| **Utis** | Privacy & PII redaction | Deterministic Rust rules live (`privacy.rs`); local model planned |
-| **Tiresias** | Routing & System-1/System-2 escalation | Rule & ConformalGate logic in core; local model planned |
-| **Aiolos** | Context compression & tool-output summaries | Cheap-model delegation live in Penelope; local specialist planned |
-| **Argos** | Judge & verification scoring | Planned |
-| **Klea** | Training data filtering & deduplication | Planned |
-| **Telemach** | Coding & multi-step execution | Delegated to user's chosen main model (`claude`, DeepSeek, local, etc.) |
-| **Proteus** | ML engineering & MoE architecture surgery | Planned |
+No model is published yet. Penelope has a place for most of these jobs already. Until the small model is ready, something else does the work.
 
-<details>
-<summary><strong>Research Principles & Odyssey Naming</strong></summary>
+| Model | Job, and who does it today | Model | Job, and who does it today |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/nostos.png" alt="Nostos, tool calling" width="190"> | Tool calls. Today a cheap general model, Nostos is in training. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/utis.png" alt="Utis, privacy and PII detection" width="190"> | Finding secrets and personal data. Today fixed rules. |
+| <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/tiresias.png" alt="Tiresias, router and decisions" width="190"> | Choosing the model for a request. Today fixed rules. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/aiolos.png" alt="Aiolos, compression and summaries" width="190"> | Shortening long output. Today a cheap general model. |
+| <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/argos.png" alt="Argos, judge and scoring" width="190"> | Judging an answer. Today a cheap general model. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/telemach.png" alt="Telemach, coding and agents" width="190"> | Writing code. Today the main model you choose. |
+| <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/klea.png" alt="Klea, data filter" width="190"> | Filtering training data. Not in use yet. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/proteus.png" alt="Proteus, ML engineering and MoE conversion" width="190"> | Planning training runs. Not in use yet. |
 
-### Rules for Every Number
-1. Every result names its run: model, test set, script, hardware, date, and seed.
-2. Frozen test sets are created before training data and never enter training.
-3. Planned targets are marked as planned — never mixed into results tables.
-4. Single-run, single-seed results explicitly say so.
-5. Training data comes only from open-licensed models whose terms permit training on outputs; user data never enters Laertes model training.
+Runs and data of people who use Penelope never go into the training of these models.
 
-### Names from the Odyssey
-- **Laertes:** father of Odysseus.
-- **Penelope:** weaves by day and unravels by night (`penelope memory unravel`).
-- **Panto (*Pantognostis*):** "the one who knows all" — logs every run and error.
-- **Nostos:** the journey home. **Tiresias:** the blind seer. **Utis:** "Nobody". **Aiolos:** keeper of the winds. **Argos:** the faithful hound. **Klea (*Eurykleia*):** who recognizes the scar. **Telemach:** builder of the ship. **Proteus:** the shapeshifting sea god.
+## Not public yet
 
-</details>
+- **Penelope Desktop** is the same core in a window. It opens with the first release.
+- **Panto** trains the small models.
+- **ScreenCodec Protocol** gives a model a web page as structured text in place of a picture.
 
-## Take Part
+## Take part
 
-- **Open Source contributions (Apache 2.0):** Pull requests and benchmarks are welcome on [Panto-Engine](https://github.com/LaertesAI/Panto-Engine).
-- **Bug reports & feedback for Penelope:** Open an issue on [LaertesAI/Penelope](https://github.com/LaertesAI/Penelope/issues).
-- **Guidelines:** See [CONTRIBUTING.md](https://github.com/LaertesAI/.github/blob/main/CONTRIBUTING.md) and [SECURITY.md](https://github.com/LaertesAI/.github/blob/main/SECURITY.md).
+A bug or an idea goes into the [issues of Penelope](https://github.com/LaertesAI/Penelope/issues/new/choose). A pull request is welcome in [laertes-search](https://github.com/LaertesAI/laertes-search). The licence of Penelope asks for an agreement before a change, see [CONTRIBUTING.md](https://github.com/LaertesAI/.github/blob/main/CONTRIBUTING.md). A weakness goes to a [private report](https://github.com/LaertesAI/.github/blob/main/SECURITY.md).
+
+<sub>The names come from the Odyssey. By day Penelope weaves a shroud for Laertes, at night she undoes part of it. <code>penelope memory unravel</code> does that with the newest notes.</sub>

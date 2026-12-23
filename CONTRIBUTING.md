@@ -1,24 +1,29 @@
 # Contributing to Laertes
 
-These rules hold for public repositories of Laertes that have no CONTRIBUTING file of their own, including
-[Panto-Engine](https://github.com/LaertesAI/Panto-Engine) and [Penelope](https://github.com/LaertesAI/Penelope). One developer maintains the code, so an answer can take days.
+These rules hold for the public repositories of Laertes that have no CONTRIBUTING file of their own. One developer
+maintains the code, so an answer can take days.
+
+| Repository | Licence | What you can send |
+|---|---|---|
+| [laertes-search](https://github.com/LaertesAI/laertes-search) | MIT | issues and pull requests. Your change is under MIT too. |
+| [Penelope](https://github.com/LaertesAI/Penelope) | Laertes Source-Available Non-Commercial Non-Derivative License 1.0 | issues. The licence allows no changed versions, so a pull request needs a written yes in its issue first. |
 
 ## Before you write code
 
 1. Search the open issues of the repository.
-2. Open an issue for a bug or an idea and wait for one answer. A pull request without an issue may be closed.
-3. Read `docs/ROADMAP.md` of the repository. It lists every known limit and every planned part.
+2. Open an issue for a bug or an idea and wait for an answer. A pull request without an issue may be closed.
+3. For Penelope read [`docs/ROADMAP.md`](https://github.com/LaertesAI/Penelope/blob/main/docs/ROADMAP.md). It lists the known limits and the planned parts.
 
 ## What a change needs
 
 | Rule | Check |
 |---|---|
 | One pull request holds one change. | The title names it in one sentence. |
-| The build is clean. | `cargo build --release` ends without a warning. |
-| Every test passes. | `cargo test` in `cli/`, no test calls a model. |
+| The build is clean. | `cargo build --release` and `cargo clippy` end without a new warning. |
+| Every test passes. | `cargo test --workspace` in Penelope, `cargo test` in laertes-search. No test calls a model or the network. |
 | A new part has a test. | One unit test without a model call. |
 | A number names its run. | Model, date and count of runs stand next to it. |
-| A changed command, key or setting is in the README. | The diff holds both files. |
+| A changed command, key or setting is in the documents. | The diff holds both files. |
 | No secret is in the diff. | No key, token, password or private address. |
 
 ## Rules for tools in Penelope
@@ -34,9 +39,3 @@ These rules hold for public repositories of Laertes that have no CONTRIBUTING fi
 - Sentences are short and name numbers and files.
 - A claim that was not measured says so.
 - A commit message is one sentence that says what changed.
-
-## Licence
-
-Each repository defines its own licence in its `LICENSE` file:
-- **[Panto-Engine](https://github.com/LaertesAI/Panto-Engine):** Open Source under **Apache 2.0** (free for personal, research, and commercial use). Contributions are licensed under Apache 2.0.
-- **[Penelope](https://github.com/LaertesAI/Penelope) & [Penelope-Desktop](https://github.com/LaertesAI/Penelope-Desktop):** **Laertes Source-Available Non-Commercial Non-Derivative License 1.0** (free to download and run for personal/research use; no modifications, derivative works, or commercial use without written permission). Bug reports and issues are welcome; code changes require explicit written agreement.

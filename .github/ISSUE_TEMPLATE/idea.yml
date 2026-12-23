@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        `docs/ROADMAP.md` and `docs/PLAN.md` list the planned parts. Name the row if your idea is one of them.
+        `docs/ROADMAP.md` and `docs/NEXT.md` list the planned parts. Name the row if your idea is one of them.
   - type: textarea
     id: problem
     attributes:
@@ -32,7 +32,10 @@ body:
         - privacy filter
         - full screen interface
         - providers and models
-        - plugins and MCP
+        - plugins, mods and MCP
+        - clusters, workflows and factories
+        - agents, teams and bots
+        - web search
         - other
     validations:
       required: true
