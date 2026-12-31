@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://huggingface.co/LaertesAI"><img src="https://img.shields.io/badge/Hugging_Face-LaertesAI_(Apache_2.0)-2B74B1?style=flat-square&labelColor=181818" alt="Hugging Face LaertesAI"></a>
-  <a href="https://huggingface.co/spaces/LaertesAI/Nostos-0.6B-Tool-Calling-Demo"><img src="https://img.shields.io/badge/HF_Space-Showcase_%26_Ollama_Builder-17857B?style=flat-square&labelColor=181818" alt="Interactive Showcase"></a>
+  <a href="https://huggingface.co/spaces/LaertesAI/Nostos-0.6B-Tool-Calling-Demo"><img src="https://img.shields.io/badge/HF_Space-Live_Browser_Arena_(WASM)-17857B?style=flat-square&labelColor=181818" alt="Interactive Showcase"></a>
   <a href="https://github.com/LaertesAI/Penelope"><img src="https://img.shields.io/badge/Penelope-v0.13.5_(Rust)-D2693F?style=flat-square&labelColor=181818" alt="Penelope v0.13.5"></a>
   <a href="https://github.com/LaertesAI/laertes-search"><img src="https://img.shields.io/badge/laertes--search-MCP_(MIT)-525252?style=flat-square&labelColor=181818" alt="laertes-search MCP"></a>
 </p>
@@ -23,12 +23,12 @@ cargo install --git https://github.com/LaertesAI/laertes-search
 claude mcp add search -- laertes-search
 ```
 
-**[Open Local Agent Trio on Hugging Face](https://huggingface.co/LaertesAI)** — our first three specialist models (**Nostos 0.6B**, **Telemach 1.5B**, **Telemach 7B**) are published under **Apache 2.0** as full BF16 weights and ready-to-run GGUF quantizations, alongside an open 20-case tool-calling [eval sample](https://huggingface.co/datasets/LaertesAI/nostos-tool-calling-eval-sample) and an interactive [Showcase & Ollama Builder](https://huggingface.co/spaces/LaertesAI/Nostos-0.6B-Tool-Calling-Demo).
+**[Open Local Agent Trio on Hugging Face](https://huggingface.co/LaertesAI)** — our first three specialist models (**Nostos 0.6B**, **Telemach 1.5B**, **Telemach 7B**) are published under **Apache 2.0** as full BF16 weights and ready-to-run GGUF quantizations, alongside an open 20-case tool-calling [eval sample](https://huggingface.co/datasets/LaertesAI/nostos-tool-calling-eval-sample) and an interactive [Live Browser WASM Arena & IDE Config Builder](https://huggingface.co/spaces/LaertesAI/Nostos-0.6B-Tool-Calling-Demo).
 
 ## Open models on Hugging Face (Apache 2.0)
 
 <p align="center">
-  <a href="https://huggingface.co/collections/LaertesAI/laertes-open-local-agent-trio-apache-20-6b2a98160ef3b914a517b4ad">
+  <a href="https://huggingface.co/collections/LaertesAI/ready-to-run-locally-gguf-ollama-and-lm-studio-6b2a98160ef3b914a517b4ad">
     <img src="https://huggingface.co/spaces/LaertesAI/README/resolve/main/assets/laertes-agent-trio.png" alt="The Laertes Open Local Agent Trio: Nostos 0.6B, Telemach 1.5B and Telemach 7B" width="100%">
   </a>
 </p>
@@ -37,11 +37,11 @@ In a verified 3-module coding DAG inside Penelope (`models → storage → servi
 
 | Model | Job | Measured result | Size (GGUF) | Run locally (`Ollama`) | Links |
 | :--- | :--- | :--- | :---: | :--- | :---: |
-| [**Nostos 0.6B**](https://huggingface.co/LaertesAI/Nostos-0.6B) | Strict JSON tool calls & abstention | **91.8 %** unseen schemas *(+56.4 pts vs `Qwen3-0.6B`)* | ~640 MB (`Q8_0`) | `ollama run hf.co/LaertesAI/Nostos-0.6B-GGUF:Q8_0` | [GGUF](https://huggingface.co/LaertesAI/Nostos-0.6B-GGUF) · [BF16](https://huggingface.co/LaertesAI/Nostos-0.6B) |
-| [**Telemach 1.5B**](https://huggingface.co/LaertesAI/Telemach-1.5B) | Fast RLVR/GRPO code worker | **73.2 %** HE · **68.3 %** HE+ · **72.5 %** MBPP · **65.1 %** MBPP+ *(+5.3 pts)* | ~1.0 GB (`Q4_K_M`) | `ollama run hf.co/LaertesAI/Telemach-1.5B-GGUF:Q8_0` | [GGUF](https://huggingface.co/LaertesAI/Telemach-1.5B-GGUF) · [BF16](https://huggingface.co/LaertesAI/Telemach-1.5B) |
+| [**Nostos 0.6B**](https://huggingface.co/LaertesAI/Nostos-0.6B) | Strict JSON tool calls & abstention | **91.8 %** unseen schemas *(+56.4 pts vs `Qwen3-0.6B`)* | ~640 MB (`Q8_0`) | `ollama run hf.co/LaertesAI/Nostos-0.6B-GGUF:Q8_0` | [GGUF](https://huggingface.co/LaertesAI/Nostos-0.6B-GGUF) · [MLX](https://huggingface.co/LaertesAI/Nostos-0.6B-MLX-8bit) · [BF16](https://huggingface.co/LaertesAI/Nostos-0.6B) |
+| [**Telemach 1.5B**](https://huggingface.co/LaertesAI/Telemach-1.5B) | Fast RLVR/GRPO code worker | **73.2 %** HE · **68.3 %** HE+ · **72.5 %** MBPP · **65.1 %** MBPP+ *(+5.3 pts)* | ~1.0 GB (`Q4_K_M`) | `ollama run hf.co/LaertesAI/Telemach-1.5B-GGUF:Q8_0` | [GGUF](https://huggingface.co/LaertesAI/Telemach-1.5B-GGUF) · [MLX](https://huggingface.co/LaertesAI/Telemach-1.5B-MLX-4bit) · [BF16](https://huggingface.co/LaertesAI/Telemach-1.5B) |
 | [**Telemach 7B**](https://huggingface.co/LaertesAI/Telemach-7B) | Single-GPU RLVR coder | **87.8 %** HE · **83.5 %** HE+ · **81.0 %** MBPP · **70.4 %** MBPP+ *(4-bit NF4)* | ~4.7 GB (`Q4_K_M`) | `ollama run hf.co/LaertesAI/Telemach-7B-GGUF:Q4_K_M` | [GGUF](https://huggingface.co/LaertesAI/Telemach-7B-GGUF) · [BF16](https://huggingface.co/LaertesAI/Telemach-7B) |
 
-- **Collections:** [Ready to Run Locally (GGUF · Ollama & LM Studio)](https://huggingface.co/collections/LaertesAI/laertes-open-local-agent-trio-apache-20-6b2a98160ef3b914a517b4ad) · [Full BF16 Weights & Reproducible Evals](https://huggingface.co/collections/LaertesAI/full-bf16-weights-and-reproducible-evals-apache-20-6b2d07972ef13292993ee113)
+- **Collections:** [Ready to Run Locally (GGUF · Ollama & LM Studio)](https://huggingface.co/collections/LaertesAI/ready-to-run-locally-gguf-ollama-and-lm-studio-6b2a98160ef3b914a517b4ad) · [Full BF16 Weights & Reproducible Evals](https://huggingface.co/collections/LaertesAI/full-bf16-weights-and-reproducible-evals-apache-20-6b2d07972ef13292993ee113)
 - **Limits:** Nostos 0.6B is strictly a tool router and still over-abstains on parts of public single-turn BFCL v4. Telemach 1.5B is built for scoped modules behind test gates, not solo multi-repo refactors. Telemach 7B EvalPlus numbers above were measured in 4-bit NF4 on a single consumer GPU; full BF16 weights and GGUFs are published, and a full BF16 `vllm` head-to-head rerun is queued.
 
 ## Measured against Claude Code
@@ -64,7 +64,7 @@ Two families — **Nostos** and **Telemach** — are published on Hugging Face u
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/nostos.png" alt="Nostos, tool calling" width="190"> | Tool calls & abstention. **Published (Apache 2.0):** [Nostos 0.6B](https://huggingface.co/LaertesAI/Nostos-0.6B) ([GGUF](https://huggingface.co/LaertesAI/Nostos-0.6B-GGUF)). | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/utis.png" alt="Utis, privacy and PII detection" width="190"> | Finding secrets and personal data. Today fixed rules. |
 | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/tiresias.png" alt="Tiresias, router and decisions" width="190"> | Choosing the model for a request. Today fixed rules. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/aiolos.png" alt="Aiolos, compression and summaries" width="190"> | Shortening long output. Today a cheap general model. |
-| <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/argos.png" alt="Argos, judge and scoring" width="190"> | Judging an answer. Today a cheap general model. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/telemach.png" alt="Telemach, coding and agents" width="190"> | Writing scoped code. **Published (Apache 2.0):** [Telemach 1.5B](https://huggingface.co/LaertesAI/Telemach-1.5B) & [7B](https://huggingface.co/LaertesAI/Telemach-7B) ([GGUF](https://huggingface.co/collections/LaertesAI/laertes-open-local-agent-trio-apache-20-6b2a98160ef3b914a517b4ad)). |
+| <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/argos.png" alt="Argos, judge and scoring" width="190"> | Judging an answer. Today a cheap general model. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/telemach.png" alt="Telemach, coding and agents" width="190"> | Writing scoped code. **Published (Apache 2.0):** [Telemach 1.5B](https://huggingface.co/LaertesAI/Telemach-1.5B) & [7B](https://huggingface.co/LaertesAI/Telemach-7B) ([GGUF](https://huggingface.co/collections/LaertesAI/ready-to-run-locally-gguf-ollama-and-lm-studio-6b2a98160ef3b914a517b4ad)). |
 | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/klea.png" alt="Klea, data filter" width="190"> | Filtering training data. Not in use yet. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/proteus.png" alt="Proteus, ML engineering and MoE conversion" width="190"> | Planning training runs. Not in use yet. |
 
 Runs and data of people who use Penelope never go into the training of these models.
