@@ -24,6 +24,15 @@ cargo install --git https://github.com/LaertesAI/laertes-search
 claude mcp add search -- laertes-search
 ```
 
+**Four more MIT building blocks for local coding agents:**
+
+| Repo | What it does |
+|---|---|
+| [laertes-budget-mcp](https://github.com/LaertesAI/laertes-budget-mcp) | Rust MCP server + CLI: compresses long build/test/diff output to a hard byte budget, keeps error blocks, raw logs stay page-able. |
+| [laertes-ast-map](https://github.com/LaertesAI/laertes-ast-map) | Rust MCP server + CLI: compact repo and symbol maps (Rust, Python, TypeScript/JavaScript, Go) within a hard byte budget. Zero dependencies. |
+| [nostos-router-sdk](https://github.com/LaertesAI/nostos-router-sdk) | Python + TypeScript SDK: Nostos routes and validates tool calls locally, with abstention and safe cloud fallback. |
+| [local-coding-agent-configs](https://github.com/LaertesAI/local-coding-agent-configs) | Ready configs for Continue, Cline, Roo Code, aider, Claude Desktop, Cursor and Penelope with local models + MCP servers. |
+
 **[Open Local Agent Trio on Hugging Face](https://huggingface.co/LaertesAI)** — our first three specialist models (**Nostos 0.6B**, **Telemach 1.5B**, **Telemach 7B**) are published under **Apache 2.0** as full BF16 weights and ready-to-run GGUF quantizations, alongside an open 20-case tool-calling [eval sample](https://huggingface.co/datasets/LaertesAI/nostos-tool-calling-eval-sample) and an interactive [Live Browser WASM Arena & IDE Config Builder](https://huggingface.co/spaces/LaertesAI/Nostos-0.6B-Tool-Calling-Demo).
 
 ## Open models on Hugging Face (Apache 2.0)
