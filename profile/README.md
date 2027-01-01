@@ -7,6 +7,7 @@
   <a href="https://huggingface.co/spaces/LaertesAI/Nostos-0.6B-Tool-Calling-Demo"><img src="https://img.shields.io/badge/HF_Space-Live_Browser_Arena_(WASM)-17857B?style=flat-square&labelColor=181818" alt="Interactive Showcase"></a>
   <a href="https://github.com/LaertesAI/Penelope"><img src="https://img.shields.io/badge/Penelope-v0.13.5_(Rust)-D2693F?style=flat-square&labelColor=181818" alt="Penelope v0.13.5"></a>
   <a href="https://github.com/LaertesAI/laertes-search"><img src="https://img.shields.io/badge/laertes--search-MCP_(MIT)-525252?style=flat-square&labelColor=181818" alt="laertes-search MCP"></a>
+  <a href="https://discord.gg/Z8H6BMJxjT"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=181818" alt="Laertes AI Discord"></a>
 </p>
 
 # Laertes
