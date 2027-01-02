@@ -24,14 +24,16 @@ cargo install --git https://github.com/LaertesAI/laertes-search
 claude mcp add search -- laertes-search
 ```
 
-**Four more MIT building blocks for local coding agents:**
+**Six more open-source building blocks for local coding agents:**
 
 | Repo | What it does |
 |---|---|
-| [laertes-budget-mcp](https://github.com/LaertesAI/laertes-budget-mcp) | Rust MCP server + CLI: compresses long build/test/diff output to a hard byte budget, keeps error blocks, raw logs stay page-able. |
-| [laertes-ast-map](https://github.com/LaertesAI/laertes-ast-map) | Rust MCP server + CLI: compact repo and symbol maps (Rust, Python, TypeScript/JavaScript, Go) within a hard byte budget. Zero dependencies. |
-| [nostos-router-sdk](https://github.com/LaertesAI/nostos-router-sdk) | Python + TypeScript SDK: Nostos routes and validates tool calls locally, with abstention and safe cloud fallback. |
-| [local-coding-agent-configs](https://github.com/LaertesAI/local-coding-agent-configs) | Ready configs for Continue, Cline, Roo Code, aider, Claude Desktop, Cursor and Penelope with local models + MCP servers. |
+| [laertes-budget-mcp](https://github.com/LaertesAI/laertes-budget-mcp) | Rust MCP server + CLI: compresses long build/test/diff output to a hard byte budget, keeps error blocks, raw logs stay page-able (MIT). |
+| [laertes-ast-map](https://github.com/LaertesAI/laertes-ast-map) | Rust MCP server + CLI: compact repo and symbol maps (Rust, Python, TypeScript/JavaScript, Go) within a hard byte budget. Zero dependencies (MIT). |
+| [laertes-redact-mcp](https://github.com/LaertesAI/laertes-redact-mcp) | Rust MCP server + CLI: 100% offline deterministic secret and PII redaction with a reversible session vault (MIT). |
+| [nostos-router-sdk](https://github.com/LaertesAI/nostos-router-sdk) | Python + TypeScript SDK: Nostos routes and validates tool calls locally, with abstention and safe cloud fallback (MIT). |
+| [local-coding-agent-configs](https://github.com/LaertesAI/local-coding-agent-configs) | Ready configs for Continue, Cline, Roo Code, aider, Claude Desktop, Cursor and Penelope with local models + MCP servers (MIT). |
+| [tool-calling-abstention-bench](https://github.com/LaertesAI/tool-calling-abstention-bench) | Bilingual (EN/DE) LLM benchmark for unseen strict tool calling, capability-gap abstention, and prompt-injection resistance. Zero dependencies (Apache 2.0). |
 
 **[Open Local Agent Trio on Hugging Face](https://huggingface.co/LaertesAI)** — our first three specialist models (**Nostos 0.6B**, **Telemach 1.5B**, **Telemach 7B**) are published under **Apache 2.0** as full BF16 weights and ready-to-run GGUF quantizations, alongside an open 20-case tool-calling [eval sample](https://huggingface.co/datasets/LaertesAI/nostos-tool-calling-eval-sample) and an interactive [Live Browser WASM Arena & IDE Config Builder](https://huggingface.co/spaces/LaertesAI/Nostos-0.6B-Tool-Calling-Demo).
 
@@ -62,7 +64,7 @@ Both sides got the same tasks with hidden checks, three rounds each. Euros are c
 |---|---|---|---|---|
 | 10 hard tasks, Sonnet on both sides | 28 of 30 solved, 0.770 € | 30 of 30 solved, 0.298 € | **−61 %** | [17 Dec 2026](https://github.com/LaertesAI/Penelope/blob/main/docs/bench/2026-12-17-claude-vs-penelope.jsonl) |
 | 15 tasks from SWE-bench Lite, Sonnet on both sides | 41 of 45 solved, 1.878 € | 41 of 45 solved, 1.270 € | **−32 %** | [17 Dec 2026](https://github.com/LaertesAI/Penelope/blob/main/docs/bench/2026-12-17-swebench-lite-claude-vs-penelope.jsonl) |
-| 8 small programs from nothing. In Penelope Haiku works and Sonnet checks | 23 of 24 solved, 1.631 € | 23 of 24 solved, 0.425 € | **−74 %** | [Claude Code, 17 Dec](https://github.com/LaertesAI/Penelope/blob/main/docs/bench/2026-12-18-newbuild-twp-haiku-sonnet.jsonl), [Penelope, 18 Dec 2026](https://github.com/LaertesAI/Penelope/blob/main/docs/bench/2026-12-18-newbuild-twp9.jsonl) |
+| 8 small programs from nothing. In Penelope Haiku works and Sonnet checks | 23 of 24 solved, 1.631 € | 23 of 24 solved, 0.425 € | **−74 %** | [RESEARCH.md](https://github.com/LaertesAI/Penelope/blob/main/docs/RESEARCH.md) |
 
 The sets are small, so one or two solved tasks more prove nothing. Penelope needed 18 % more time on the 10 hard tasks. The setup of the last row changed after a review and has not been measured again. [RESEARCH.md](https://github.com/LaertesAI/Penelope/blob/main/docs/RESEARCH.md) lists every run, including the ones that failed.
 
@@ -78,12 +80,6 @@ Two families — **Nostos** and **Telemach** — are published on Hugging Face u
 | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/klea.png" alt="Klea, data filter" width="190"> | Filtering training data. Not in use yet. | <img src="https://raw.githubusercontent.com/LaertesAI/.github/main/profile/lockups/proteus.png" alt="Proteus, ML engineering and MoE conversion" width="190"> | Planning training runs. Not in use yet. |
 
 Runs and data of people who use Penelope never go into the training of these models.
-
-## Not public yet
-
-- **Penelope Desktop** is the same core in a window. It is locked until the first release as well.
-- **Panto** trains the small models.
-- **ScreenCodec Protocol** gives a model a web page as structured text in place of a picture.
 
 ## Take part
 
